@@ -1,3 +1,3 @@
-Welcome to the dooku.nvim wiki!
+Congatulations, you found the secret debug options, have fun!
 
 [Advanced options](https://github.com/Zeioth/dooku.nvim/wiki/advanced_options)
