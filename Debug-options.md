@@ -1,4 +1,3 @@
-## Advanced configuration options
 99% of the time you won't need these advanced options. This is only for people who want more flexibility.
 
 ``` lua
