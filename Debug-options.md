@@ -35,7 +35,7 @@ rustdoc_args = ""                                                              -
 -- godoc specific settings
 godoc_filetypes = { "go" }                                                     -- for this filetypes use godoc.
 godoc_html_url = "localhost:6060"                                              -- url of the godoc server to open with :DookuOpen. When you use :DookuGenerate at least once, the godoc server will keep running until neovin is closed (unless you manually kill the godoc process first).
-godocdoc_args = ""                                                             -- optional args to pass to the command "godoc". If you change the url, make sure to also change it on godoc_html_url.
+godoc_args = "-index"                                                             -- optional args to pass to the command "godoc". You can check all available args running 'godoc --help'. If you change the url, make sure to also change it on godoc_html_url.
 ```
 
 ## FAQ
