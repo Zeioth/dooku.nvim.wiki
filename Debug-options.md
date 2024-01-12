@@ -28,7 +28,6 @@ jsdoc_clone_to_dir = "vim-typedoc-template"                                    -
 jsdoc_clone_cmd_post = ""                                                      -- runs a command after cloning. If you set this option manually, make sure you copy 'jsdoc.json' from 'jsdoc_clone_to_dir', into the root directory here.
 jsdoc_args = { "-c", "jsdoc.json", "--readme", "README.md" }                   -- optional args to pass to the command "jsdoc".
 
-
 -- rustdoc specific settings
 rustdoc_filetypes = { "rust" }                                                 -- for this filetypes use rustdoc
 rustdoc_docs_dir = "target/doc"                                                -- the rustdoc dir. for rust, this options is only for opening the docs. If you want to change the location where the target directory is created, use the option cargo_rustdoc_args.
