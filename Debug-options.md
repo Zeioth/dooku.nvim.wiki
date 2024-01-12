@@ -43,3 +43,4 @@ godoc_args = { "-index" }                                                      -
 
 ## FAQ
 * **Explain `:DookuAutoSetup` to me in detail**: All this command do is to clone a repo `clone_config_repo` into a dir `clone_to_dir` inside your project root, and then run a command `clone_cmd_post` to copy the files from the cloned repo to another location, if needed. Normally you don't need to touch any of these options.
+* **Dooku.nvim fail if I try to pass args to the generator**: Be aware you are passing args directly to the lua function [vim.uv.spawn](https://neovim.io/doc/user/luvref.html#uv.spawn()). This function will fail silently if you try to pass a empty string as any of its values. Also, it gets a array of words instead of just a string, so it might take a bit of tweaking depending how the generator get parameters. But normally it's something like: `{ "arg1=value", `arg2`, }` or `{ "arg1", "value", "arg2" }`.
