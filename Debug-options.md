@@ -17,7 +17,7 @@ typedoc_html_file = "index.html"                                                
 typedoc_clone_config_repo = "https://github.com/Zeioth/vim-typedoc-template.git" -- repo to clone if auto_setup.
 typedoc_clone_to_dir = "vim-typedoc-template"                                    -- clone into this dir.
 typedoc_clone_cmd_post = ""                                                      -- runs a command after cloning. If you set this option manually, make sure you copy 'typedoc.json' from 'typedoc_clone_to_dir', into the root directory here.
-typedoc_cmd = "typedoc -c jsdoc.json --readme README.md"                         -- command to run typedoc.
+typedoc_cmd = "typedoc"                                                        -- command to run typedoc.
 
 -- jsdoc specific settings
 jsdoc_filetypes = { "javascript" }                                             -- for this filetypes use jsdoc
