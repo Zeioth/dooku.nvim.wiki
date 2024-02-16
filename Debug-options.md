@@ -26,7 +26,7 @@ jsdoc_html_file = "index.html"                                                 -
 jsdoc_clone_config_repo = "https://github.com/Zeioth/vim-jsdoc-template.git"   -- repo to clone if auto_setup.
 jsdoc_clone_to_dir = "vim-typedoc-template"                                    -- clone into this dir.
 jsdoc_clone_cmd_post = ""                                                      -- runs a command after cloning. If you set this option manually, make sure you copy 'jsdoc.json' from 'jsdoc_clone_to_dir', into the root directory here.
-jsdoc_cmd = { jsdoc -c jsdoc.json --readme README.md"                          -- command to run jsdoc.
+jsdoc_cmd = "jsdoc -c jsdoc.json --readme README.md"                           -- command to run jsdoc.
 
 -- rustdoc specific settings
 rustdoc_filetypes = { "rust" }                                                 -- for this filetypes use rustdoc
