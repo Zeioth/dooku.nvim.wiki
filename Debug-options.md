@@ -8,7 +8,7 @@ doxygen_html_file = "html/index.html"                                           
 doxygen_clone_config_repo = "https://github.com/Zeioth/vim-doxygen-template.git" -- repo to clone if auto_setup.
 doxygen_clone_to_dir = "doxygen"                                                 -- clone into this dir.
 doxygen_clone_cmd_post = ""                                                      -- runs a command after cloning.
-doxygen_args = { "Doxyfile" }                                                    -- optional args to pass to the command "doxygen".
+doxygen_cmd = { "doxygen Doxyfile" }                                             -- command to run doxygen.
 
 -- typedoc specific settings
 typedoc_filetypes = { "typescript" }                                             -- for this filetypes use typedoc
@@ -17,7 +17,7 @@ typedoc_html_file = "index.html"                                                
 typedoc_clone_config_repo = "https://github.com/Zeioth/vim-typedoc-template.git" -- repo to clone if auto_setup.
 typedoc_clone_to_dir = "vim-typedoc-template"                                    -- clone into this dir.
 typedoc_clone_cmd_post = ""                                                      -- runs a command after cloning. If you set this option manually, make sure you copy 'typedoc.json' from 'typedoc_clone_to_dir', into the root directory here.
-typedoc_args = { "-c", "jsdoc.json", "--readme", "README.md" }                   -- optional args to pass to the command "typedoc".
+typedoc_cmd = "typedoc -c jsdoc.json --readme README.md"                         -- command to run typedoc.
 
 -- jsdoc specific settings
 jsdoc_filetypes = { "javascript" }                                             -- for this filetypes use jsdoc
@@ -26,18 +26,18 @@ jsdoc_html_file = "index.html"                                                 -
 jsdoc_clone_config_repo = "https://github.com/Zeioth/vim-jsdoc-template.git"   -- repo to clone if auto_setup.
 jsdoc_clone_to_dir = "vim-typedoc-template"                                    -- clone into this dir.
 jsdoc_clone_cmd_post = ""                                                      -- runs a command after cloning. If you set this option manually, make sure you copy 'jsdoc.json' from 'jsdoc_clone_to_dir', into the root directory here.
-jsdoc_args = { "-c", "jsdoc.json", "--readme", "README.md" }                   -- optional args to pass to the command "jsdoc".
+jsdoc_cmd = { jsdoc -c jsdoc.json --readme README.md"                          -- command to run jsdoc.
 
 -- rustdoc specific settings
 rustdoc_filetypes = { "rust" }                                                 -- for this filetypes use rustdoc
 rustdoc_docs_dir = "target/doc"                                                -- the rustdoc dir. for rust, this options is only for opening the docs. If you want to change the location where the target directory is created, use the option cargo_rustdoc_args.
 rustdoc_html_file = "index.html"                                               -- html file to open with :DookuOpen. This path starts in rustdoc_docs_dir/crate_name, instead of the root directory. crate_name value will be the name of the project root.
-rustdoc_args = { "rustdoc" }                                                   -- optional args to pass to the command "cargo rustdoc". Because the options offered by "cargo rustdoc" are a bit limited, you might want to pass -- at the end and pass any of the options you have in "rustdoc --help". But if you do so, be aware some of them may not work with "cargo rustdoc". If this is your care, run the command manually on the terminal first to ensure it works correctly.
+rustdoc_cmd = "cargo rustdoc"                                                  -- command to run rustdoc. Because the options offered by "cargo rustdoc" are a bit limited, you might want to pass -- at the end and pass any of the options you have in "rustdoc --help". But if you do so, be aware some of them may not work with "cargo rustdoc". If this is your care, run the command manually on the terminal first to ensure it works correctly.
 
 -- godoc specific settings
 godoc_filetypes = { "go" }                                                     -- for this filetypes use godoc.
 godoc_html_url = "localhost:6060"                                              -- url of the godoc server to open with :DookuOpen. When you use :DookuGenerate at least once, the godoc server will keep running until neovin is closed (unless you manually kill the godoc process first).
-godoc_args = { "-index" }                                                      -- optional args to pass to the command "godoc". You can check all available args running 'godoc --help'. If you change the url, make sure to also change it on godoc_html_url.
+godoc_cmd = "godoc -index"                                                     -- command to run godoc.
 ```
 
 ## FAQ
