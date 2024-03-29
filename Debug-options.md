@@ -21,10 +21,10 @@ typedoc_cmd = "typedoc"                                                         
 
 -- jsdoc specific settings
 jsdoc_filetypes = { "javascript" }                                               -- for this filetypes use jsdoc
-jsdoc_docs_dir = "docs"                                                          -- the typedoc dir.
+jsdoc_docs_dir = "docs"                                                          -- the jsdoc dir.
 jsdoc_html_file = "index.html"                                                   -- html file to open with :DookuOpen. This path starts in jsdoc_docs_dir, instead of the root directory.
 jsdoc_clone_config_repo = "https://github.com/Zeioth/vim-jsdoc-template.git"     -- repo to clone if auto_setup.
-jsdoc_clone_to_dir = "vim-typedoc-template"                                      -- clone into this dir.
+jsdoc_clone_to_dir = "vim-jsdoc-template"                                        -- clone into this dir.
 jsdoc_clone_cmd_post = ""                                                        -- runs a command after cloning. If you set this option manually, make sure you copy 'jsdoc.json' from 'jsdoc_clone_to_dir', into the root directory here.
 jsdoc_cmd = "jsdoc -c jsdoc.json --readme README.md"                             -- command to run jsdoc.
 
@@ -38,8 +38,17 @@ rustdoc_cmd = "cargo rustdoc"                                                   
 godoc_filetypes = { "go" }                                                       -- for this filetypes use godoc.
 godoc_html_url = "localhost:6060"                                                -- url of the godoc server to open with :DookuOpen. When you use :DookuGenerate at least once, the godoc server will keep running until neovin is closed (unless you manually kill the godoc process first).
 godoc_cmd = "godoc -index"                                                       -- command to run godoc.
+
+-- ldoc specific settings
+ldoc_filetypes = { "lua" }                                                      -- for this filetypes use ldoc
+ldoc_docs_dir = "docs"                                                          -- the ldoc dir.
+ldoc_html_file = "index.html"                                                   -- html file to open with :DookuOpen. This path starts in ldoc_docs_dir, instead of the root directory.
+ldoc_clone_config_repo = "https://github.com/Zeioth/dooku-ldoc-template.git"    -- repo to clone if auto_setup.
+ldoc_clone_to_dir = "dooku-ldoc-template"                                       -- clone into this dir.
+ldoc_clone_cmd_post = ""                                                        -- runs a command after cloning. If you set this option manually, make sure you copy 'config.ld' from 'ldoc_clone_to_dir', into the root directory here.
+ldoc_cmd = "ldoc ."                                                             -- command to run ldoc.
 ```
 
 ## FAQ
 * **Explain `:DookuAutoSetup` to me in detail**: All this command do is to clone a repo `clone_config_repo` into a dir `clone_to_dir` inside your project root, and then run a command `clone_cmd_post` to copy the files from the cloned repo to another location, if needed. Normally you don't need to touch any of these options.
-* **If dooku.nvim does nothing**: Ensure you can run the commands defined in `jsdoc_cmd`, `typedoc_cmd`, `doxygen_cmd`, `godoc_cmd` or `rustdoc_cmd` on your terminal without errors.
+* **If dooku.nvim does nothing**: Ensure you can run the commands defined in `jsdoc_cmd`, `typedoc_cmd`, `doxygen_cmd`, `godoc_cmd`, `rustdoc_cmd` or `ldoc_cmd` on your terminal without errors.
