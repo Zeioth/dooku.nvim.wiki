@@ -48,11 +48,11 @@ ldoc_clone_to_dir = "dooku-ldoc-template"                                       
 ldoc_clone_cmd_post = ""                                                        -- runs a command after cloning. If you set this option manually, make sure you copy 'config.ld' from 'ldoc_clone_to_dir', into the root directory here.
 ldoc_cmd = "ldoc ."                                                             -- command to run ldoc.
 
--- jsdoc specific settings
+-- yard specific settings
 yard_filetypes = { "ruby" }                                                     -- for this filetypes use yard.
-yard_docs_dir = "docc"                                                          -- the jsdoc dir.
+yard_docs_dir = "doc"                                                           -- the yard doc dir.
 yard_html_file = "index.html"                                                   -- html file to open with :DookuOpen. This path starts in yard_docs_dir, instead of the root directory.
-jsdoc_cmd = "yard"                                                              -- command to run jsdoc.
+jsdoc_cmd = "yard"                                                              -- command to run yard.
 ```
 
 ## FAQ
