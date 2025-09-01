@@ -32,7 +32,7 @@ jsdoc_cmd = "jsdoc -c jsdoc.json --readme README.md"                            
 rustdoc_filetypes = { "rust" }                                                   -- for this filetypes use rustdoc.
 rustdoc_docs_dir = "target/doc"                                                  -- the rustdoc dir. for rust, this options is only for opening the docs. If you want to change the location where the target directory is created, use the option cargo_rustdoc_args.
 rustdoc_html_file = "index.html"                                                 -- html file to open with :DookuOpen. This path starts in rustdoc_docs_dir/crate_name, instead of the root directory. crate_name value will be the name of the project root.
-rustdoc_cmd = "cargo rustdoc"                                                    -- command to run rustdoc. Because the options offered by "cargo rustdoc" are a bit limited, you might want to pass -- at the end and pass any of the options you have in "rustdoc --help". But if you do so, be aware some of them may not work with "cargo rustdoc". If this is your care, run the command manually on the terminal first to ensure it works correctly.
+rustdoc_cmd = "cargo rustdoc"                                                    -- command to run rustdoc. Because the options offered by "cargo rustdoc" are a bit limited, you might want to pass -- at the end and pass any of the options you have in "rustdoc --help". But if you do so, be aware some of them may not work with "cargo rustdoc". If this is your case, run the command manually on the terminal first to ensure it works correctly.
 
 -- godoc specific settings
 godoc_filetypes = { "go" }                                                       -- for this filetypes use godoc.
